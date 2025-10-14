@@ -19,5 +19,5 @@ In case its not installed already, go ahead and install keras and tensorflow. By
 |-----------|-------------|
 | [demo.ipynb](./demo.ipynb) | Notebook containing the demo on using Keras 3 with PennyLane |
 | [requirements.txt](./requirements.txt) | List of required packages to run the demo |
-| [requirements.txt](./requirements.in) | A short list of essential packages to run the demo|
+| [requirements.in](./requirements.in) | A short list of essential packages to run the demo|
 | [model.keras](./model.keras) | Saved Keras 3 model containing the PennyLane QNode |
