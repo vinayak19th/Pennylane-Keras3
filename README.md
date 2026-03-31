@@ -2,6 +2,9 @@
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
 </a>
 
+
+> NOTE: This functionality has been integrated into a PyPI package - [![PyPI](https://img.shields.io/badge/PyPI-3775A9?logo=pypi&logoColor=fff)](https://pypi.org/project/pennylane-keras3-layer/)  [[Source Code]](https://github.com/vinayak19th/pennylane-keras-layer)
+
 # PennyLane training with Keras 3
 Demo showing how to use Pennylane with Keras 3 with full multi-backend support (TensorFlow, JAX, PyTorch).
 
